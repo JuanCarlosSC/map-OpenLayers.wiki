@@ -3,6 +3,7 @@
 ### paginas utilizadas para crear el mapa 🗡 
 
 [page](https://jsfiddle.net/xvz86tf7/)
+`<br>`
 [page](http://jsfiddle.net/wce6zqor/)
 [page](http://openlayers.org/en/latest/examples/mouse-position.html?q=coordinate)
 [page](https://openlayers.org/en/latest/doc/tutorials/concepts.html)
